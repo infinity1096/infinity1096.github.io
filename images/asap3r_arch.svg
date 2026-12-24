@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Lato', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; fill: #111827; }
+      .label { font-family: -apple-system, BlinkMacSystemFont, 'Lato', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; fill: #1f2937; }
+      .muted { font-family: -apple-system, BlinkMacSystemFont, 'Lato', 'Helvetica Neue', Arial, sans-serif; font-weight: 600; fill: #4b5563; }
+      .green { font-family: -apple-system, BlinkMacSystemFont, 'Lato', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; fill: #156d37; }
+    </style>
+  </defs>
+
+  <!-- Clean white square card -->
+  <rect x="4" y="4" width="792" height="792" rx="24" fill="#ffffff" stroke="#e2e5ea" stroke-width="4"/>
+
+  <!-- Header -->
+  <text x="400" y="64" text-anchor="middle" class="title" font-size="42">Sparse Global Attention</text>
+
+  <!-- ==================== LEFT: CLUSTERED QUERIES (6x6 grid) ==================== -->
+  <text x="176" y="122" text-anchor="middle" class="label" font-size="34">Queries</text>
+
+  <!-- Query grid: x=36, y=144, cell=40, step=46 (width = 6*46 - 6 = 270 -> x=36..306, height = 6*46 - 6 = 270 -> y=144..414) -->
+  <!-- Colors: c1 purple (#e9def7/#7c52a8), c2 amber (#fcead2/#c47a1f), c3 teal (#d5f0ea/#1b7a68) -->
+  <g transform="translate(36, 144)">
+    <!-- Row 0 -->
+    <rect x="0"   y="0" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <rect x="46"  y="0" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="92"  y="0" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <rect x="138" y="0" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="184" y="0" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <rect x="230" y="0" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <!-- Row 1 -->
+    <rect x="0"   y="46" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <rect x="46"  y="46" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <rect x="92"  y="46" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="138" y="46" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <rect x="184" y="46" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <rect x="230" y="46" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <!-- Row 2 -->
+    <rect x="0"   y="92" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <rect x="46"  y="92" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <rect x="92"  y="92" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <rect x="138" y="92" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="184" y="92" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <rect x="230" y="92" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <!-- Row 3 -->
+    <rect x="0"   y="138" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="46"  y="138" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <rect x="92"  y="138" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <rect x="138" y="138" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="184" y="138" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="230" y="138" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <!-- Row 4 -->
+    <rect x="0"   y="184" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <rect x="46"  y="184" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <rect x="92"  y="184" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="138" y="184" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <rect x="184" y="184" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <rect x="230" y="184" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <!-- Row 5 -->
+    <rect x="0"   y="230" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="46"  y="230" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="92"  y="230" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <rect x="138" y="230" width="40" height="40" rx="6" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <rect x="184" y="230" width="40" height="40" rx="6" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <rect x="230" y="230" width="40" height="40" rx="6" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+  </g>
+
+  <!-- k-means label + cluster chips -->
+  <text x="171" y="458" text-anchor="middle" class="muted" font-size="30" font-style="italic">k-means clusters</text>
+  <g transform="translate(46, 478)">
+    <rect x="0" y="0" width="26" height="26" rx="5" fill="#e9def7" stroke="#7c52a8" stroke-width="3.5"/>
+    <text x="36" y="23" class="label" font-size="30" fill="#7c52a8">c1</text>
+    <rect x="88" y="0" width="26" height="26" rx="5" fill="#fcead2" stroke="#c47a1f" stroke-width="3.5"/>
+    <text x="124" y="23" class="label" font-size="30" fill="#c47a1f">c2</text>
+    <rect x="176" y="0" width="26" height="26" rx="5" fill="#d5f0ea" stroke="#1b7a68" stroke-width="3.5"/>
+    <text x="212" y="23" class="label" font-size="30" fill="#1b7a68">c3</text>
+  </g>
+
+  <!-- ==================== ARROWS: QUERIES -> 3 CLUSTER KEY GRIDS ==================== -->
+  <!-- Center of query grid right edge: (312, 279) -->
+  <!-- To c1 (426, 204) -->
+  <path d="M 314 279 C 358 279, 366 204, 412 204" fill="none" stroke="#7c52a8" stroke-width="5.5" stroke-linecap="round"/>
+  <polygon points="424,204 407,194 407,214" fill="#7c52a8"/>
+  <!-- To c2 (426, 364) -->
+  <path d="M 314 279 C 358 279, 366 364, 412 364" fill="none" stroke="#c47a1f" stroke-width="5.5" stroke-linecap="round"/>
+  <polygon points="424,364 407,354 407,374" fill="#c47a1f"/>
+  <!-- To c3 (426, 524) -->
+  <path d="M 314 279 C 362 279, 358 524, 412 524" fill="none" stroke="#1b7a68" stroke-width="5.5" stroke-linecap="round"/>
+  <polygon points="424,524 407,514 407,534" fill="#1b7a68"/>
+
+  <!-- ==================== RIGHT: CLUSTER TOP KEYS (3 sparse boxes) ==================== -->
+  <text x="598" y="122" text-anchor="middle" class="label" font-size="34">Selected Keys</text>
+
+  <!-- Box 1 (c1 purple): x=430, y=144, w=336, h=124 (10x4 mini grid: cell=24, step=31, pad=14) -->
+  <rect x="430" y="144" width="336" height="124" rx="16" fill="#ffffff" stroke="#7c52a8" stroke-width="5"/>
+  <g transform="translate(446, 157)">
+    <!-- Background 10x4 light cells -->
+    <g fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5">
+      <rect x="0" y="0" width="24" height="20" rx="3"/><rect x="31" y="0" width="24" height="20" rx="3"/><rect x="62" y="0" width="24" height="20" rx="3"/><rect x="93" y="0" width="24" height="20" rx="3"/><rect x="124" y="0" width="24" height="20" rx="3"/><rect x="155" y="0" width="24" height="20" rx="3"/><rect x="186" y="0" width="24" height="20" rx="3"/><rect x="217" y="0" width="24" height="20" rx="3"/><rect x="248" y="0" width="24" height="20" rx="3"/><rect x="279" y="0" width="24" height="20" rx="3"/>
+      <rect x="0" y="26" width="24" height="20" rx="3"/><rect x="31" y="26" width="24" height="20" rx="3"/><rect x="62" y="26" width="24" height="20" rx="3"/><rect x="93" y="26" width="24" height="20" rx="3"/><rect x="124" y="26" width="24" height="20" rx="3"/><rect x="155" y="26" width="24" height="20" rx="3"/><rect x="186" y="26" width="24" height="20" rx="3"/><rect x="217" y="26" width="24" height="20" rx="3"/><rect x="248" y="26" width="24" height="20" rx="3"/><rect x="279" y="26" width="24" height="20" rx="3"/>
+      <rect x="0" y="52" width="24" height="20" rx="3"/><rect x="31" y="52" width="24" height="20" rx="3"/><rect x="62" y="52" width="24" height="20" rx="3"/><rect x="93" y="52" width="24" height="20" rx="3"/><rect x="124" y="52" width="24" height="20" rx="3"/><rect x="155" y="52" width="24" height="20" rx="3"/><rect x="186" y="52" width="24" height="20" rx="3"/><rect x="217" y="52" width="24" height="20" rx="3"/><rect x="248" y="52" width="24" height="20" rx="3"/><rect x="279" y="52" width="24" height="20" rx="3"/>
+      <rect x="0" y="78" width="24" height="20" rx="3"/><rect x="31" y="78" width="24" height="20" rx="3"/><rect x="62" y="78" width="24" height="20" rx="3"/><rect x="93" y="78" width="24" height="20" rx="3"/><rect x="124" y="78" width="24" height="20" rx="3"/><rect x="155" y="78" width="24" height="20" rx="3"/><rect x="186" y="78" width="24" height="20" rx="3"/><rect x="217" y="78" width="24" height="20" rx="3"/><rect x="248" y="78" width="24" height="20" rx="3"/><rect x="279" y="78" width="24" height="20" rx="3"/>
+    </g>
+    <!-- Shared coverage keys (blue - identical positions in all 3 boxes) -->
+    <g fill="#2563eb">
+      <rect x="31" y="0" width="24" height="20" rx="3"/>
+      <rect x="186" y="26" width="24" height="20" rx="3"/>
+      <rect x="93" y="52" width="24" height="20" rx="3"/>
+      <rect x="248" y="78" width="24" height="20" rx="3"/>
+    </g>
+    <!-- Cluster c1 top keys (green) -->
+    <g fill="#16803c">
+      <rect x="0" y="0" width="24" height="20" rx="3"/>
+      <rect x="93" y="0" width="24" height="20" rx="3"/>
+      <rect x="31" y="26" width="24" height="20" rx="3"/>
+      <rect x="62" y="26" width="24" height="20" rx="3"/>
+      <rect x="155" y="52" width="24" height="20" rx="3"/>
+      <rect x="279" y="26" width="24" height="20" rx="3"/>
+    </g>
+  </g>
+
+  <!-- Box 2 (c2 amber): y=304 -->
+  <rect x="430" y="304" width="336" height="124" rx="16" fill="#ffffff" stroke="#c47a1f" stroke-width="5"/>
+  <g transform="translate(446, 317)">
+    <g fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5">
+      <rect x="0" y="0" width="24" height="20" rx="3"/><rect x="31" y="0" width="24" height="20" rx="3"/><rect x="62" y="0" width="24" height="20" rx="3"/><rect x="93" y="0" width="24" height="20" rx="3"/><rect x="124" y="0" width="24" height="20" rx="3"/><rect x="155" y="0" width="24" height="20" rx="3"/><rect x="186" y="0" width="24" height="20" rx="3"/><rect x="217" y="0" width="24" height="20" rx="3"/><rect x="248" y="0" width="24" height="20" rx="3"/><rect x="279" y="0" width="24" height="20" rx="3"/>
+      <rect x="0" y="26" width="24" height="20" rx="3"/><rect x="31" y="26" width="24" height="20" rx="3"/><rect x="62" y="26" width="24" height="20" rx="3"/><rect x="93" y="26" width="24" height="20" rx="3"/><rect x="124" y="26" width="24" height="20" rx="3"/><rect x="155" y="26" width="24" height="20" rx="3"/><rect x="186" y="26" width="24" height="20" rx="3"/><rect x="217" y="26" width="24" height="20" rx="3"/><rect x="248" y="26" width="24" height="20" rx="3"/><rect x="279" y="26" width="24" height="20" rx="3"/>
+      <rect x="0" y="52" width="24" height="20" rx="3"/><rect x="31" y="52" width="24" height="20" rx="3"/><rect x="62" y="52" width="24" height="20" rx="3"/><rect x="93" y="52" width="24" height="20" rx="3"/><rect x="124" y="52" width="24" height="20" rx="3"/><rect x="155" y="52" width="24" height="20" rx="3"/><rect x="186" y="52" width="24" height="20" rx="3"/><rect x="217" y="52" width="24" height="20" rx="3"/><rect x="248" y="52" width="24" height="20" rx="3"/><rect x="279" y="52" width="24" height="20" rx="3"/>
+      <rect x="0" y="78" width="24" height="20" rx="3"/><rect x="31" y="78" width="24" height="20" rx="3"/><rect x="62" y="78" width="24" height="20" rx="3"/><rect x="93" y="78" width="24" height="20" rx="3"/><rect x="124" y="78" width="24" height="20" rx="3"/><rect x="155" y="78" width="24" height="20" rx="3"/><rect x="186" y="78" width="24" height="20" rx="3"/><rect x="217" y="78" width="24" height="20" rx="3"/><rect x="248" y="78" width="24" height="20" rx="3"/><rect x="279" y="78" width="24" height="20" rx="3"/>
+    </g>
+    <!-- Shared coverage keys (blue) -->
+    <g fill="#2563eb">
+      <rect x="31" y="0" width="24" height="20" rx="3"/>
+      <rect x="186" y="26" width="24" height="20" rx="3"/>
+      <rect x="93" y="52" width="24" height="20" rx="3"/>
+      <rect x="248" y="78" width="24" height="20" rx="3"/>
+    </g>
+    <!-- Cluster c2 top keys (green) -->
+    <g fill="#16803c">
+      <rect x="155" y="0" width="24" height="20" rx="3"/>
+      <rect x="217" y="0" width="24" height="20" rx="3"/>
+      <rect x="124" y="26" width="24" height="20" rx="3"/>
+      <rect x="248" y="26" width="24" height="20" rx="3"/>
+      <rect x="186" y="52" width="24" height="20" rx="3"/>
+      <rect x="124" y="78" width="24" height="20" rx="3"/>
+    </g>
+  </g>
+
+  <!-- Box 3 (c3 teal): y=464 -->
+  <rect x="430" y="464" width="336" height="124" rx="16" fill="#ffffff" stroke="#1b7a68" stroke-width="5"/>
+  <g transform="translate(446, 477)">
+    <g fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5">
+      <rect x="0" y="0" width="24" height="20" rx="3"/><rect x="31" y="0" width="24" height="20" rx="3"/><rect x="62" y="0" width="24" height="20" rx="3"/><rect x="93" y="0" width="24" height="20" rx="3"/><rect x="124" y="0" width="24" height="20" rx="3"/><rect x="155" y="0" width="24" height="20" rx="3"/><rect x="186" y="0" width="24" height="20" rx="3"/><rect x="217" y="0" width="24" height="20" rx="3"/><rect x="248" y="0" width="24" height="20" rx="3"/><rect x="279" y="0" width="24" height="20" rx="3"/>
+      <rect x="0" y="26" width="24" height="20" rx="3"/><rect x="31" y="26" width="24" height="20" rx="3"/><rect x="62" y="26" width="24" height="20" rx="3"/><rect x="93" y="26" width="24" height="20" rx="3"/><rect x="124" y="26" width="24" height="20" rx="3"/><rect x="155" y="26" width="24" height="20" rx="3"/><rect x="186" y="26" width="24" height="20" rx="3"/><rect x="217" y="26" width="24" height="20" rx="3"/><rect x="248" y="26" width="24" height="20" rx="3"/><rect x="279" y="26" width="24" height="20" rx="3"/>
+      <rect x="0" y="52" width="24" height="20" rx="3"/><rect x="31" y="52" width="24" height="20" rx="3"/><rect x="62" y="52" width="24" height="20" rx="3"/><rect x="93" y="52" width="24" height="20" rx="3"/><rect x="124" y="52" width="24" height="20" rx="3"/><rect x="155" y="52" width="24" height="20" rx="3"/><rect x="186" y="52" width="24" height="20" rx="3"/><rect x="217" y="52" width="24" height="20" rx="3"/><rect x="248" y="52" width="24" height="20" rx="3"/><rect x="279" y="52" width="24" height="20" rx="3"/>
+      <rect x="0" y="78" width="24" height="20" rx="3"/><rect x="31" y="78" width="24" height="20" rx="3"/><rect x="62" y="78" width="24" height="20" rx="3"/><rect x="93" y="78" width="24" height="20" rx="3"/><rect x="124" y="78" width="24" height="20" rx="3"/><rect x="155" y="78" width="24" height="20" rx="3"/><rect x="186" y="78" width="24" height="20" rx="3"/><rect x="217" y="78" width="24" height="20" rx="3"/><rect x="248" y="78" width="24" height="20" rx="3"/><rect x="279" y="78" width="24" height="20" rx="3"/>
+    </g>
+    <!-- Shared coverage keys (blue) -->
+    <g fill="#2563eb">
+      <rect x="31" y="0" width="24" height="20" rx="3"/>
+      <rect x="186" y="26" width="24" height="20" rx="3"/>
+      <rect x="93" y="52" width="24" height="20" rx="3"/>
+      <rect x="248" y="78" width="24" height="20" rx="3"/>
+    </g>
+    <!-- Cluster c3 top keys (green) -->
+    <g fill="#16803c">
+      <rect x="62" y="52" width="24" height="20" rx="3"/>
+      <rect x="0" y="78" width="24" height="20" rx="3"/>
+      <rect x="31" y="78" width="24" height="20" rx="3"/>
+      <rect x="217" y="52" width="24" height="20" rx="3"/>
+      <rect x="279" y="52" width="24" height="20" rx="3"/>
+      <rect x="279" y="78" width="24" height="20" rx="3"/>
+    </g>
+  </g>
+
+  <!-- ==================== BOTTOM: LEGEND + EXACT UNION SOFTMAX PILL ==================== -->
+  <!-- Key legend (left) -->
+  <g transform="translate(36, 628)">
+    <rect x="0" y="4" width="28" height="28" rx="5" fill="#2563eb"/>
+    <text x="40" y="29" class="label" font-size="30" fill="#1e40af">Coverage keys</text>
+
+    <rect x="0" y="56" width="28" height="28" rx="5" fill="#16803c"/>
+    <text x="40" y="81" class="label" font-size="30" fill="#156d37">Cluster top keys</text>
+  </g>
+
+  <!-- Exact Union Softmax / Speedup pill (right) -->
+  <rect x="430" y="618" width="336" height="140" rx="20" fill="#e6f4ea" stroke="#16803c" stroke-width="4.5"/>
+  <text x="598" y="676" text-anchor="middle" class="green" font-size="34">Exact Union Softmax</text>
+  <text x="598" y="728" text-anchor="middle" class="title" font-size="34">5% keys · 7× faster</text>
+</svg>

@@ -70,6 +70,293 @@
             style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;">
             <tbody>
 
+              <tr onmouseleave="memor_stop()" onmouseenter="memor_start()" bgcolor="#ffffd0">
+                <td style="padding:16px;width:20%;vertical-align:middle">
+                  <div class="one">
+                    <video id="memor_video" width="160" height="160" poster="images/memor_poster.png" muted loop playsinline preload="auto">
+                      <source src="images/memor_hover.mp4" type="video/mp4">
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                  <script type="text/javascript">
+                    function memor_start() {
+                      var v = document.getElementById('memor_video');
+                      v.currentTime = 0;
+                      v.play();
+                    }
+
+                    function memor_stop() {
+                      var v = document.getElementById('memor_video');
+                      v.pause();
+                      if (v.readyState >= 1) {
+                        v.currentTime = 0.8;
+                      }
+                    }
+                  </script>
+                </td>
+                <td style="padding:8px;width:80%;vertical-align:middle">
+                  <a href="https://facebookresearch.github.io/memor/">
+                    <span class="papertitle">Memor: Scaling Flexible Memory Decoding for Spatial Intelligence</span>
+                  </a>
+                  <br>
+                  <a href="https://nik-v9.github.io/">Nikhil Keetha*</a>,
+                  <strong>Yuchen Zhang*</strong>,
+                  <a href="https://demuc.de/">Johannes Schönberger</a>,
+                  <a href="https://www.linkedin.com/in/duncan-zauss/">Duncan Zauss</a>,
+                  <a href="https://m.lopezantequera.com/">Manuel Lopez-Antequera</a>,
+                  <a href="https://meharkhurana03.github.io/">Mehar Khurana</a>,
+                  <a href="https://www.linkedin.com/in/darshil-jariwala/">Darshil Jariwala</a>,
+                  <a href="https://msjeon.me/">Minsik Jeon</a>,
+                  <a href="https://thelowesttype.github.io/">Saksham Sharma</a>,
+                  <a href="https://jaykarhade.github.io/">Jay Karhade</a>,
+                  <a href="https://oasisartisan.github.io/">Omar Alama</a>,
+                  <a href="https://scholar.google.com/citations?user=f-4YHeMAAAAJ">Lorenzo Bertoni</a>,
+                  <a href="https://lpanaf.github.io/">Linfei Pan</a>,
+                  <a href="https://www.linkedin.com/in/kevin-sheridan-7552b9106/">Kevin Sheridan</a>,
+                  <a href="https://kvuong2711.github.io/">Khiem Vuong</a>,
+                  <a href="https://jensenzhou.com/research/">Jensen Zhou</a>,
+                  <a href="https://richardt.name/">Christian Richardt</a>,
+                  <a href="https://phogzone.com/">Peter Hedman</a>,
+                  <a href="https://scholar.google.com/citations?user=484sccEAAAAJ">Samuel Rota Bulò</a>,
+                  <a href="https://shubhtuls.github.io/">Shubham Tulsiani</a>,
+                  <a href="https://theairlab.org/team/sebastian/">Sebastian Scherer</a>,
+                  <a href="https://theairlab.org/team/wenshan/">Wenshan Wang</a>,
+                  <a href="https://www.cs.cmu.edu/~deva/">Deva Ramanan</a>,
+                  <a href="https://scholar.google.com/citations?user=CxbDDRMAAAAJ">Peter Kontschieder</a>
+                  <br>
+                  <em>arXiv</em>, 2026
+                  <br>
+                  <a href="https://facebookresearch.github.io/memor/">project page</a>
+                  /
+                  <a href="https://arxiv.org/abs/2612.38632">arXiv</a>
+                  /
+                  <a href="https://facebookresearch.github.io/memor/#supplement/pretraining-recipe">supplementary</a>
+                  /
+                  <a href="https://github.com/facebookresearch/memor">code</a>
+                  /
+                  <a href="https://huggingface.co/facebook/memor">model</a>
+                  <p></p>
+                  <p>
+                    A memory backbone that encodes offline/online image streams into a set of Memory Tokens, decoded via
+                    cross-attention for 3D reconstruction, 4D tracking, view synthesis, language grounding, and
+                    navigation.
+                  </p>
+                </td>
+              </tr>
+
+              <tr onmouseleave="asap3r_stop()" onmouseenter="asap3r_start()">
+                <td style="padding:16px;width:20%;vertical-align:middle">
+                  <div class="one">
+                    <div class="two" id='asap3r_image'><img src='images/asap3r_arch.svg' width="160" height="160"></div>
+                    <img src='images/asap3r_truck.webp' style="width:160px;height:160px;object-fit:contain;background:#ffffff;">
+                  </div>
+                  <script type="text/javascript">
+                    function asap3r_start() {
+                      document.getElementById('asap3r_image').style.opacity = "1";
+                    }
+
+                    function asap3r_stop() {
+                      document.getElementById('asap3r_image').style.opacity = "0";
+                    }
+                    asap3r_stop()
+                  </script>
+                </td>
+                <td style="padding:8px;width:80%;vertical-align:middle">
+                  <a href="https://asap3r.github.io/">
+                    <span class="papertitle">ASAP-3R: Towards Training-Free Extreme Sparsity in Geometric Foundation Models</span>
+                  </a>
+                  <br>
+                  <a href="https://ry-lu.github.io">Ryan Lu</a>,
+                  <strong>Yuchen Zhang</strong>,
+                  <a href="https://jedyang.com">Jianing Yang</a>,
+                  <a href="https://ri.cmu.edu/ri-faculty/wenshan-wang">Wenshan Wang</a>,
+                  <a href="https://web.eecs.umich.edu/~chaijy/">Joyce Chai</a>,
+                  <a href="https://theairlab.org/team/sebastian/">Sebastian Scherer</a>
+                  <br>
+                  <em>arXiv</em>, 2026
+                  <br>
+                  <a href="https://asap3r.github.io/">project page</a>
+                  /
+                  <a href="https://arxiv.org/abs/2612.14391">arXiv</a>
+                  /
+                  <a href="https://github.com/ry-lu/asap3r">code</a>
+                  <p></p>
+                  <p>
+                    A training-free sparse attention method that clusters queries and targets each cluster's top keys,
+                    achieving up to 7× faster 3D reconstruction at 5% key budget.
+                  </p>
+                </td>
+              </tr>
+
+              <tr onmouseleave="loopmap_stop()" onmouseenter="loopmap_start()" bgcolor="#ffffd0">
+                <td style="padding:16px;width:20%;vertical-align:middle">
+                  <div class="one">
+                    <div class="two" id='loopmap_image'><video id="loopmap_video" style="width:160px;height:160px;object-fit:contain;background:#ffffff;" muted loop playsinline preload="auto">
+                        <source src="images/loopmap_kitti.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+
+                      </video></div>
+                    <img src='images/loopmap.jpg' style="width:160px;height:160px;object-fit:contain;background:#ffffff;">
+                  </div>
+                  <script type="text/javascript">
+                    function loopmap_start() {
+                      var v = document.getElementById('loopmap_video');
+                      v.currentTime = 0;
+                      v.play();
+                      document.getElementById('loopmap_image').style.opacity = "1";
+                    }
+
+                    function loopmap_stop() {
+                      document.getElementById('loopmap_image').style.opacity = "0";
+                      var v = document.getElementById('loopmap_video');
+                      v.pause();
+                    }
+                    loopmap_stop()
+                  </script>
+                </td>
+                <td style="padding:8px;width:80%;vertical-align:middle">
+                  <a href="https://facebookresearch.github.io/loopmap/">
+                    <span class="papertitle">LoopMap: Structure-from-Motion by Looping a Feedforward Transformer</span>
+                  </a>
+                  <br>
+                  <a href="https://lpanaf.github.io/">Linfei Pan</a>,
+                  <a href="https://scholar.google.com/citations?user=484sccEAAAAJ">Samuel Rota Bulò</a>,
+                  <a href="https://nik-v9.github.io/">Nikhil Keetha</a>,
+                  <a href="https://www.linkedin.com/in/duncan-zauss/">Duncan Zauss</a>,
+                  <strong>Yuchen Zhang</strong>,
+                  <a href="https://m.lopezantequera.com/">Manuel Lopez-Antequera</a>,
+                  <a href="https://phogzone.com/">Peter Hedman</a>,
+                  <a href="https://scholar.google.com/citations?user=CxbDDRMAAAAJ">Peter Kontschieder</a>,
+                  <a href="https://demuc.de/">Johannes Schönberger</a>
+                  <br>
+                  <em>arXiv</em>, 2026
+                  <br>
+                  <a href="https://facebookresearch.github.io/loopmap/">project page</a>
+                  /
+                  <a href="https://arxiv.org/abs/2612.10865">arXiv</a>
+                  /
+                  <a href="https://github.com/facebookresearch/loopmap">code</a>
+                  /
+                  <a href="https://huggingface.co/facebook/loopmap">model</a>
+                  <p></p>
+                  <p>
+                    Loops a pretrained feedforward 3D transformer at test time to iteratively refine poses and geometry,
+                    scaling to hard view graphs and incremental or hierarchical SfM.
+                  </p>
+                </td>
+              </tr>
+
+              <tr onmouseleave="tartanmatch_stop()" onmouseenter="tartanmatch_start()">
+                <td style="padding:16px;width:20%;vertical-align:middle">
+                  <div class="one">
+                    <video id="tartanmatch_video" width="160" height="160" poster="images/tartanmatch_poster.png" muted loop playsinline preload="auto">
+                      <source src="images/tartanmatch_hover.mp4" type="video/mp4">
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                  <script type="text/javascript">
+                    function tartanmatch_start() {
+                      var v = document.getElementById('tartanmatch_video');
+                      v.currentTime = 0;
+                      v.play();
+                    }
+
+                    function tartanmatch_stop() {
+                      var v = document.getElementById('tartanmatch_video');
+                      v.pause();
+                      if (v.readyState >= 1) {
+                        v.currentTime = 0;
+                      }
+                    }
+                  </script>
+                </td>
+                <td style="padding:8px;width:80%;vertical-align:middle">
+                  <a href="https://tartanmatch.github.io/">
+                    <span class="papertitle">TartanMatch: Towards Universal Dense Correspondence Across Modalities</span>
+                  </a>
+                  <br>
+                  <a href="https://hjoonkwon.github.io/">Hyeokjoon Kwon*</a>,
+                  <a href="https://caijiting.github.io/">Jiting Cai*</a>,
+                  <a href="https://www.linkedin.com/in/ruogu-li-47a896364/">Ruogu Li*</a>,
+                  <a href="https://www.linkedin.com/in/kritanbhandari/">Kritan Bhandari</a>,
+                  <a href="https://geethikah21.github.io/">Geethika Hemkumar</a>,
+                  <a href="https://www.parvmaheshwari.com/">Parv Maheshwari</a>,
+                  <a href="http://yuhengqiu.com/">Yuheng Qiu</a>,
+                  <strong>Yuchen Zhang</strong>,
+                  <a href="https://theairlab.org/team/sebastian/">Sebastian Scherer</a>,
+                  <a href="http://www.wangwenshan.com/">Wenshan Wang</a>
+                  <br>
+                  <em>arXiv</em>, 2026
+                  <br>
+                  <a href="https://tartanmatch.github.io/">project page</a>
+                  /
+                  <a href="https://arxiv.org/abs/2610.14513">arXiv</a>
+                  /
+                  <a href="https://github.com/castacks/tartanmatch">code</a>
+                  /
+                  <a href="https://huggingface.co/theairlabcmu/TartanMatch">model</a>
+                  <p></p>
+                  <p>
+                    A unified dense correspondence model across all pairwise combinations of RGB, Event, Thermal,
+                    Depth, and LiDAR modalities.
+                  </p>
+                </td>
+              </tr>
+
+              <tr onmouseleave="any4d_stop()" onmouseenter="any4d_start()">
+                <td style="padding:16px;width:20%;vertical-align:middle">
+                  <div class="one">
+                    <video id="any4d_video" width="160" height="160" poster="images/any4d_poster.png" muted loop playsinline preload="auto">
+                      <source src="images/any4d_hover.mp4" type="video/mp4">
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                  <script type="text/javascript">
+                    function any4d_start() {
+                      var v = document.getElementById('any4d_video');
+                      v.currentTime = 0;
+                      v.play();
+                    }
+
+                    function any4d_stop() {
+                      var v = document.getElementById('any4d_video');
+                      v.pause();
+                      if (v.readyState >= 1) {
+                        v.currentTime = 1.0;
+                      }
+                    }
+                  </script>
+                </td>
+                <td style="padding:8px;width:80%;vertical-align:middle">
+                  <a href="https://any-4d.github.io/">
+                    <span class="papertitle">Any4D: Unified Feed-Forward Metric 4D Reconstruction</span>
+                  </a>
+                  <br>
+                  <a href="https://jaykarhade.github.io/">Jay Karhade</a>,
+                  <a href="https://nik-v9.github.io/">Nikhil Keetha</a>,
+                  <strong>Yuchen Zhang</strong>,
+                  <a href="https://www.linkedin.com/in/tanisha-gupta-2a1934221/">Tanisha Gupta</a>,
+                  <a href="https://akashsharma02.github.io/">Akash Sharma</a>,
+                  <a href="https://theairlab.org/team/sebastian/">Sebastian Scherer</a>,
+                  <a href="https://www.cs.cmu.edu/~deva/">Deva Ramanan</a>
+                  <br>
+                  <em>CVPR</em>, 2026
+                  <br>
+                  <a href="https://any-4d.github.io/">project page</a>
+                  /
+                  <a href="https://arxiv.org/abs/2512.10935">arXiv</a>
+                  /
+                  <a href="https://github.com/Any-4D/Any4D">code</a>
+                  /
+                  <a href="https://huggingface.co/spaces/theairlabcmu/Any4D">demo</a>
+                  <p></p>
+                  <p>
+                    A feed-forward transformer for metric-scale 4D reconstruction, predicting dense 3D geometry and
+                    scene flow from RGB or multi-modal videos.
+                  </p>
+                </td>
+              </tr>
+
               <tr onmouseout="mapa_stop()" onmouseover="mapa_start()">
                 <td style="padding:16px;width:20%;vertical-align:middle">
                   <div class="one">
